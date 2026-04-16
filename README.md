@@ -2,7 +2,7 @@
 
 A high-throughput inventory update engine that converts noisy SKU updates into efficient delta batches ready for marketplace ingestion.
 
-![alt text](image.png)
+![alt text](docs/image.png)
 
 ## Features
 - Change detection using hashing
@@ -17,4 +17,4 @@ A high-throughput inventory update engine that converts noisy SKU updates into e
 
 ```bash
 pip install -r requirements.txt
-python examples/demo_run.py
+python -m examples.demo_run
