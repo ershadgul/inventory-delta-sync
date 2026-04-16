@@ -2,6 +2,8 @@
 
 A high-throughput inventory update engine that converts noisy SKU updates into efficient delta batches ready for marketplace ingestion.
 
+![alt text](image.png)
+
 ## Features
 - Change detection using hashing
 - Event deduplication / idempotency
